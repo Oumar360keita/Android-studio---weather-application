@@ -1,0 +1,13 @@
+
+API KEY:4dc51f1957d1188f52974467cf3d1c98	Default
+
+Partie 1:
+
+4. https://worldtimeapi.org/api/timezone/America/New_York
+   https://worldtimeapi.org/api/timezone/Europe/Paris
+
+5. https://restcountries.com/v3.1/name/France
+   https://restcountries.com/v3.1/name/Russia
+
+6.http://api.exchangeratesapi.io/v1/latest?access_key=1245a3eebeefca20cd3f19dbd30cc3ee&base=EUR&symbols=EUR
+  http://api.exchangeratesapi.io/v1/latest?access_key=1245a3eebeefca20cd3f19dbd30cc3ee&base=USD&symbols=USD

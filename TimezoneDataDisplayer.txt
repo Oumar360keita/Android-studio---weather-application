@@ -1,0 +1,29 @@
+import java.io.IOException;
+import java.net.URISyntaxException;
+import java.net.URLEncoder;
+import java.nio.charset.StandardCharsets;
+
+public class TimezoneDataDisplayer {
+    public static final String WORLDTIMEAPI_EUROPE_URL = "https://worldtimeapi.org/api/timezone/Europe";
+    public static final String WORLDTIMEAPI_AMERICA_URL = "https://worldtimeapi.org/api/timezone/America";
+    public static final String WORLDTIMEAPI_ASIA_URL = "https://worldtimeapi.org/api/timezone/Asia";
+    public static final String WORLDTIMEAPI_AFRICA_URL = "https://worldtimeapi.org/api/timezone/Africa";
+    
+    public String getTimezoneData(String region, String city) throws IOException, URISyntaxException {
+        String encodedCity = URLEncoder.encode(city.replace(" ", "_"), StandardCharsets.UTF_8.toString());
+        String timezoneUrl;
+    if ("Europe".equalsIgnoreCase(region)) {
+        timezoneUrl = WORLDTIMEAPI_EUROPE_URL + "/" + encodedCity;
+    } else if ("America".equalsIgnoreCase(region)) {
+        timezoneUrl = WORLDTIMEAPI_AMERICA_URL + "/" + encodedCity;
+    } else if ("Asia".equalsIgnoreCase(region)) {
+        timezoneUrl = WORLDTIMEAPI_ASIA_URL + "/" + encodedCity;
+    } else if ("Africa".equalsIgnoreCase(region)) {
+        timezoneUrl = WORLDTIMEAPI_AFRICA_URL + "/" + encodedCity;
+    } else {
+        throw new IllegalArgumentException("Unsupported region: " + region);
+    }
+    
+    return HttpRequestSender.sendHttpRequest(timezoneUrl);
+    }
+}

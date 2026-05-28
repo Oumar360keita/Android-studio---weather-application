@@ -1,0 +1,11 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Users\\Tiianma\\Documents\\SAE3.02 2023-2024\\gson-2.10.1.jar"
+    ],
+    "workbench.iconTheme": "material-icon-theme",
+    "editor.suggest.insertMode":"replace",
+
+}
